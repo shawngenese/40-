@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="category\AddCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="POS.CS">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="products\AddProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="products\EditProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="products\ShowQR.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="user\AddUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="admin\CategoryManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="admin\Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="cashier\CashierScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="cashier\POSForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="category\EditCategory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="user\EditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="cashier\Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="cashier\Receipt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="admin\SalesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="admin\ProductManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="admin\UserManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
